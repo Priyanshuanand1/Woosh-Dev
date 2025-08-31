@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Profile</title>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-950 via-zinc-900 to-gray-950 flex items-center justify-center text-white font-sans">
+
+  <div class="w-full max-w-3xl p-10 rounded-3xl shadow-[0_0_80px_-20px_rgba(255,255,255,0.1)] bg-gradient-to-br from-zinc-700/30 via-white/10 to-black/20 backdrop-blur-2xl border border-white/10">
+
+
+
+    <div class="mb-10">
+      <h3 class="text-xl font-semibold text-white/80 mb-4">Edit Post</h3>
+      <form method="post" action="/update/<%= post._id %>" class="space-y-4">
+        <textarea name="content" placeholder="What's on your mind?" class="w-full h-36 p-4 resize-none bg-zinc-900/40 border border-zinc-700 rounded-xl text-sm text-white placeholder:text-zinc-400 focus:outline-none focus:ring-2 focus:ring-blue-500"><%= post.content %></textarea>
+        <input type="submit" value="Update Post" class="bg-yellow-600 hover:bg-blue-700 transition px-6 py-2 rounded-lg text-sm font-medium shadow-md cursor-pointer">
+      </form>
+    </div>
+
+
+
+    
+
+  </div>
+</body>
+</html>
